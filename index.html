@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐾 Pet Paradise</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #fffaf4;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff914d, #ffbb70);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            font-size: 32px;
+            letter-spacing: 1px;
+            font-weight: bold;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 1px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 7px 15px;
+            font-weight: 1000;
+            padding: 8px 14px;
+            border-radius: 6px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #ffbb70;
+            color: #222;
+        }
+
+        main {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            min-height: 60vh;
+        }
+
+        .sidebarA,
+        .sidebarB {
+            background-color: #fff0d5;
+            padding: 20px;
+            border-radius: 12px;
+            flex: 1;
+            font-weight: 500;
+            box-shadow: 0 0 8px black;
+            transition: 0.3s;
+        }
+
+        .sidebarA:hover,
+        .sidebarB:hover {
+            box-shadow: 0px 4px 20px black;
+        }
+
+        .maincontent {
+            background-color: #fff;
+            flex: 3;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .maincontent h2 {
+            color: #ff914d;
+            margin-bottom: 10px;
+        }
+
+        .pet-section {
+            margin-top: 25px;
+        }
+
+        .pet-section h3 {
+            color: #ff914d;
+            margin-bottom: 5px;
+        }
+
+        .pet-section img {
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 10px;
+            transition: transform 0.4s ease;
+        }
+
+        .pet-section img:hover {
+            transform: scale(1.05);
+        }
+
+        .sidebarB img {
+            margin-top: 60px;
+            width: 100%;
+            border-radius: 10px;
+        }
+        .sidebarB h2{
+            margin-top: 20px;
+            text-align: center;
+        }
+        footer {
+            background: linear-gradient(90deg, #ff914d, #ffbb70);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 16px;
+            margin-top: 40px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 900px) {
+            main {
+                flex-direction: column;
+            }
+
+            .sidebarA,
+            .sidebarB {
+                flex: unset;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>🐾 Pet Paradise </header>
+
+        <nav>
+            <a href="index.html"><i class="bi bi-house"></i>Home</a>
+            <a href="pet.html"><i class="bi bi-body-text"></i>Pet Care</a>
+            <a href="about.html"><i class="bi bi-file-person-fill"></i>About</a>
+            <a href="contact.html"><i class="bi bi-person-lines-fill"></i>Contact</a>
+            <a href="music.mp3"><i class="bi bi-play"></i></i>Play</a>
+        </nav>
+
+        <main>
+            <div class="sidebarA">
+                <h3>Pet Tips </h3>
+                <ul>
+                    <li>Regular vet checkups keep pets healthy.</li>
+                    <li>Provide fresh food and clean water daily.</li>
+                    <li>Play with your pets — they love attention!</li>
+                    <li>Make sure they have cozy sleeping spots. </li>
+                    <br><br><br><br><br><i class="bi bi-arrow-down"></i>
+
+                    <h3>cat tips</h3>
+                    <p>Cats are one of the most popular pets in the world. They are known for their playful nature, soft
+                        fur, and graceful movements. Many people love cats because they are clean animals and can easily
+                        be trained to use a litter box. Cats enjoy spending time with their owners but also like having
+                        their own space.</p>
+
+                    <br><br><br><br><br><i class="bi bi-arrow-down"></i>
+                    <h3>Dog tips</h3>
+                    <p>Training your dog is very important. Teach basic commands like “sit,” “stay,” and “come.” Reward
+                        good behavior with treats or praise instead of punishment. Consistent training helps your dog
+                        become obedient and well-behaved, making life easier for both you and your pet.</p>
+                </ul>
+            </div>
+
+            <div class="maincontent">
+                <h2>Welcome to Pet Paradise!</h2>
+                <p>At Pet Paradise, we care about your furry friends as much as you do! Explore our adoption center, pet
+                    store,
+                    and grooming services — all designed to keep your pets happy and healthy.</p>
+
+                <div class="pet-section">
+                    <a href="content2.html">
+                        <h3>
+                            <ul>
+                                <li>Cute Dogs</li>
+                            </ul>
+                        </h3>
+                    </a>
+
+                    <p>Find adorable puppies ready for adoption. They’re playful, loving, and waiting for a forever
+                        home!</p>
+                    <a href="content1.html"><img src="img1.jpg" alt="Cute Dog"></a>
+                </div>
+
+                <div class="pet-section">
+                    <a href="content1.html">
+                        <h3>
+                            <ul>
+                                <li>Lovely Cats</li>
+                            </ul>
+                        </h3>
+                    </a>
+                    <p>Our cats are affectionate and calm — perfect companions for cozy homes and peaceful vibes.</p>
+                    <a href="content2.html"><img src="img2.jpg" alt="Cute Cat"></a>
+                </div>
+            </div>
+
+            <div class="sidebarB">
+                <h3>Our Services </h3>
+                <ul>
+                    <li>Pet Grooming</li>
+                    <li>Health Checkups</li>
+                    <li>Pet Food Delivery</li>
+                    <li>Training Sessions</li>
+                </ul>
+                <h2>PET CARING</h2>
+                <a href="content1.html"><img src="img5.jpg" alt=""></a>
+                <a href="content2.html"><img src="img6.jpg" alt=""></a>
+            </div>
+        </main>
+
+        <footer>© 2025 Pet Paradise | All Rights Reserved <i class="bi bi-globe"></i> </footer>
+    </div>
+</body>
+
+</html>
